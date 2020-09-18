@@ -4,7 +4,7 @@
 
 ### (0) 설치
 
-        !pip install lightgbm==2.2.3
+    !pip install lightgbm==2.2.3
 
 상위버전에서는 feature가 한글이면 인식을 하지 못한다고 함.
 
