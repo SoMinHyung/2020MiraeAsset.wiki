@@ -2,6 +2,15 @@
 
 <br/>
 
+### (0) 설치
+
+        !pip install lightgbm==2.2.3
+
+상위버전에서는 feature가 한글이면 인식을 하지 못한다고 함.
+
+<br/>
+
+
 ### (1) 개요 
 
 Light GBM은 Gradient Boosting 프레워크로 Tree 기반 학습 알고리즘이다.
