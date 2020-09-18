@@ -84,3 +84,4 @@ Light GBM은 Gradient Boosting 프레워크로 Tree 기반 학습 알고리즘�
 
 
 
+## 출처 : https://nurilee.com/lightgbm-definition-parameter-tuning/
